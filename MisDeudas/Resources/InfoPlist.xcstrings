@@ -1,0 +1,42 @@
+{
+  "sourceLanguage": "es",
+  "version": "1.0",
+  "strings": {
+    "CFBundleDisplayName": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mis Deudas"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mis Deudas"
+          }
+        }
+      },
+      "comment": "Bundle display name"
+    },
+    "NSFaceIDUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mis Deudas usa Face ID para proteger tu información financiera."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mis Deudas uses Face ID to protect your financial information."
+          }
+        }
+      },
+      "comment": "Privacy - Face ID Usage Description"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "sourceLanguage": "es",
+  "version": "1.0",
+  "strings": {
+    "Registrar SMS de compra en ${applicationName}": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log purchase SMS in ${applicationName}"
+          }
+        }
+      }
+    },
+    "Registrar compra en ${applicationName}": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log purchase in ${applicationName}"
+          }
+        }
+      }
+    }
+  }
+}
